@@ -1,140 +1,136 @@
+
 # Hi, I'm Robert "Big Man" Evans
 
-I work at the intersection of AI, people, workflows, and real business problems.
+**AI Enablement | Workflow Design | Business Transformation | Human-Centered AI**
 
-My background is a little unusual. I’ve spent years in real estate, training, coaching, public speaking, curriculum development, small business, and customer-facing work. More recently, I’ve been building and testing AI-enabled workflows and products hands-on.
+Technology only works when people know how to use it.
 
-What interests me most about AI is not just what the model can do.
+I've spent much of my professional life helping people understand complicated things, embrace technology, improve their businesses and become better at what they do.
 
-It’s what happens when you put AI into an actual business process.
+Today, I'm applying that experience to AI.
 
-Does it understand the situation?
-Does it know what it should do next?
-Does it know when it should stop?
-Does it know when a human needs to step in?
-Does the person using it actually trust it enough to adopt it?
+What interests me most isn't simply what AI can do. It's what happens when you introduce it into an actual business process and expect real people to work with it.
 
-Those are the kinds of problems I like working on.
+Does it solve a problem? Can we trust the results? Do people understand how to use it? And perhaps most importantly, are we actually making things better?
 
-## What I Work On
+Those are the kinds of problems I enjoy working on.
 
-- AI workflow design
-- Human-in-the-loop systems
-- AI evaluation and failure testing
-- Prompt and instruction design
-- Customer and employee AI adoption
-- Workflow automation
-- API- and webhook-connected processes
-- Conversational AI
-- Escalation and handoff logic
-- AI onboarding and enablement
-- Process improvement
-- Translating business needs into practical AI systems
+## Explore My Work
+
+These public projects demonstrate different aspects of my approach to AI implementation, enablement and evaluation.
+
+### AI Workflow Productivity Lab
+
+An interactive experiment comparing manual business workflows with AI-assisted workflows, including human review.
+
+In my initial single-participant pilot using synthetic service requests:
+
+- 46.7% reduction in processing time.
+- Manual decision accuracy: 16/24.
+- AI-assisted decision accuracy after human review: 24/24.
+
+These are controlled pilot results, not a claim of enterprise-wide productivity or ROI.
+
+You don't have to take my word for it. Try it yourself.
+
+[Launch the Interactive Lab](https://robertevanstech.github.io/ai-workflow-productivity-lab/) | [View the Repository](https://github.com/robertevanstech/ai-workflow-productivity-lab)
+
+### Human-in-the-Loop AI
+
+A practical demonstration of when a system should act independently, ask for clarification, request approval or hand responsibility to a person.
+
+In 12 synthetic test scenarios, context-aware routing improved expected decisions from 6/12 to 12/12 compared with the original keyword-based approach.
+
+[Explore the Demonstration](https://github.com/robertevanstech/human-in-the-loop-ai-demo)
+
+### AI Evaluation & Failure Testing
+
+A demonstration of identifying workflow failures, introducing safeguards and testing whether those improvements actually work.
+
+In eight modeled workflow scenarios, the introduction of safeguards improved successful outcomes from 3/8 to 8/8.
+
+Because knowing where something fails can be just as valuable as knowing where it works.
+
+[Explore the Demonstration](https://github.com/robertevanstech/ai-evaluation-failure-testing-demo)
+
+## What I Bring to AI Enablement
+
+My background isn't limited to technology.
+
+- Developed a financial literacy curriculum implemented at more than 20 college campuses.
+- Led academic departments, instructors and staff in a regulated educational environment.
+- Developed and delivered technical training, curriculum and certification preparation programs.
+- Supported CRM implementation and adoption through hands-on training and coaching.
+- Spent more than 14 years working in residential real estate, business development and client education.
+- Written books and communicated through public speaking, radio, podcasts, television and digital media.
+
+Those experiences taught me that knowing how something works and knowing how to teach someone to use it are two very different things.
+
+AI is no exception.
 
 ## What I'm Building
 
-I’m currently building an AI-enabled SaaS product for residential real estate.
+I'm currently developing an AI-enabled SaaS product for residential real estate.
 
-The goal is not to create another chatbot.
+The goal isn't to create another chatbot. It's to create an AI teammate that can carry meaningful work while understanding its responsibilities, limitations and when human judgment is necessary.
 
-The goal is to create an AI teammate that can actually carry work: respond to leads, continue conversations, remember context, gather information, know when something requires human judgment, and hand the work back to the right person when needed.
+My work includes product strategy, business requirements, workflow design, AI behavior, integrations, structured evaluation, acceptance criteria and AI-assisted software development.
 
-A lot of my work has focused on questions like:
+It's given me a whole new appreciation for both the incredible capabilities of AI and its limitations.
 
-- What should the AI be allowed to do on its own?
-- What information can it trust?
-- What happens when data is missing or conflicting?
-- How should it respond when it is uncertain?
-- When should it ask for clarification?
-- When should a response require human approval?
-- When should the AI completely step out and let a person take over?
-- How do you make all of that understandable to the person actually using the system?
+And believe me, testing those limitations is an education in itself.
 
-That has led me into workflow logic, structured testing, integrations, prompts, state management, APIs, webhooks, databases, safety controls, and a lot of trial and error.
+## Areas of Focus
+
+- AI adoption, enablement and workforce education
+- Role-based training and practical AI fluency
+- AI workflow design and process improvement
+- Human-in-the-loop systems
+- AI evaluation and failure testing
+- Responsible AI implementation
+- Conversational AI and context management
+- Workflow automation and integrations
+- Performance measurement and continuous improvement
+- AI-assisted product development
 
 ## Tools I Work With
 
-- OpenAI / ChatGPT
-- Claude
+- OpenAI / ChatGPT / Codex
+- Anthropic Claude
 - Supabase / PostgreSQL
 - Twilio
 - Vercel
-- REST APIs
-- Webhooks
-- Event-driven workflows
-- Next.js / React / TypeScript with AI-assisted development
 - GitHub
+- REST APIs and webhooks
+- Event-driven workflows
+- Next.js / React / TypeScript through AI-assisted development
 
-I’m not trying to present myself as a traditional software engineer.
-
-My strength is understanding what the business and the human actually need, then working far enough into the technology to help turn that into something real, testable, and useful.
+My strength is understanding what a business and its people actually need, then working directly with technology to turn those needs into something real, testable and useful.
 
 ## How I Think About AI
 
-I think AI works best as a teammate, not as a magic button.
+Start with the people, not the technology.
 
-That means giving it a clear job, boundaries, context, feedback, and a way to bring a human into the loop when judgment matters.
+Understand the work before trying to automate it.
 
-Good AI adoption also starts before the technology.
+Give people permission to experiment, but establish responsible boundaries.
 
-You have to understand the work first.
+Measure results, not just activity.
 
-What should be automated?
-What should be assisted?
-What should stay human?
-What should not be happening at all?
+And just because we CAN automate something, does that mean we SHOULD?
 
-I enjoy figuring that out.
+I believe the organizations that get the most out of AI will be the ones that do the best job of helping their people understand, embrace and responsibly apply it.
 
-## A Little More About Me
+## About This Portfolio
 
-Before spending this much time in AI, I spent years:
+The public projects here use synthetic scenarios and simplified implementations to demonstrate practical approaches to AI workflows, evaluation and enablement.
 
-- helping people make high-stakes real estate decisions
-- training and coaching professionals
-- developing curriculum and certification preparation programs
-- teaching technical and regulated subject matter
-- speaking to audiences ranging from small groups to more than 1,000 people
-- writing books
-- hosting and appearing on radio, podcasts, video, and television
-- running and supporting small businesses
-
-That background shapes how I approach technology.
-
-I care about whether people understand it, trust it, use it correctly, and actually get a better result because of it.
-
-## What You'll Find Here
-
-This GitHub is a public portfolio of the kind of AI and workflow work I’m doing.
-
-The projects here will focus on practical examples such as:
-
-- AI workflow orchestration
-- human-in-the-loop escalation
-- AI evaluation and testing
-- API and webhook workflows
-- AI adoption and enablement patterns
-- sanitized case studies from larger projects
-
-Some of my commercial product work is private, so the examples here are intentionally built to demonstrate the thinking and architecture without exposing proprietary code or data.
+My commercial product development remains private. No proprietary code, confidential business information or client data is included in these demonstrations.
 
 ---
 
-Thanks for stopping by.
+Thanks for stopping by!
 
-If you're working on practical AI adoption, workflow design, customer-facing AI, or human-centered automation, those are conversations I’m always interested in.
+If you're working on practical AI adoption, employee enablement, workflow improvement or human-centered automation, those are conversations I'm always interested in.
 
-<!--
-**robertevanstech/robertevanstech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Robert "Big Man" Evans**
